@@ -1,8 +1,5 @@
 #Warpwire Sakai 11 Install Instructions
 
-
-###For more visit: warpwire.com or contact us: support@warpwire.net
-
 The steps to add the Warpwire Sakai plugin to a Sakai 11 instance are as follows:
 
 1. Locate the ```<sakai-installation-location>/webapps/portal-render/vm/<skin>/includeStandardHead.vm``` file in your Sakai instance, where ```<skin>``` is the current skin in use for Sakai – in the default Sakai installation, this is the ‘neoskin’
